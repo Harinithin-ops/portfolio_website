@@ -14,11 +14,20 @@ const projects = [
     {
         title: "E-Commerce Nexus",
         description: "A premium shopping experience with high-end fashion products, featuring seamless Stripe integration and a custom admin dashboard for inventory management.",
-        tags: ["Node.js", "Express", "MongoDB", "Stripe"],
+        tags: ["React", "Html", "Css", "Vite"],
         image: "/ecommerce_platform_mockup_1778842039500.png",
         color: "#059669",
         liveLink: "https://e-commercewebsite-theta.vercel.app/",
         githubLink: "https://github.com/Harinithin-ops/e-commercewebsite"
+    },
+    {
+        title: "Clash of Clans User Tracker",
+        description: "A high-performance analytics dashboard for Clash of Clans players, featuring real-time data integration, advanced army statistics, and a sleek glassmorphism UI.",
+        tags: ["React", "Vite", "Tailwind CSS", "Framer Motion"],
+        image: "/clash_of_clans_user_tracker_mockup_1778938278406.png",
+        color: "#059669",
+        liveLink: "https://clash-of-clans-user-teacker.vercel.app/",
+        githubLink: "https://github.com/Harinithin-ops/clash_of_clans_user_teacker"
     }
 ];
 
