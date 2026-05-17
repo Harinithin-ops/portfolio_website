@@ -28,6 +28,15 @@ const projects = [
         color: "#059669",
         liveLink: "https://clash-of-clans-user-teacker.vercel.app/",
         githubLink: "https://github.com/Harinithin-ops/clash_of_clans_user_teacker"
+    },
+    {
+        title: "Kavitha Hotel",
+        description: "A premium full-stack platform for a luxury pure-vegetarian South Indian restaurant. Features a sleek glassmorphic UI, dynamic menu exploring, real-time table reservations, and an admin panel with secure email OTP verification and review moderation.",
+        tags: ["React", "Vite", "Supabase", "Bootstrap", "Framer Motion"],
+        image: "/kavitha_hotel_mockup_1778997222119.png",
+        color: "#059669",
+        liveLink: "https://kavitha-hotel.vercel.app/",
+        githubLink: "https://github.com/Harinithin-ops/kavitha_hotel"
     }
 ];
 
