@@ -36,7 +36,7 @@ const Navbar = () => {
                 </button>
                 <div className="collapse navbar-collapse" id="navbarNav">
                     <ul className="navbar-nav ms-auto fw-medium">
-                        {['home', 'about', 'skills', 'projects', 'education', 'certifications', 'contact'].map(item => (
+                        {['home', 'about', 'skills', 'projects', 'experience', 'education', 'certifications', 'contact'].map(item => (
                             <li className="nav-item" key={item}>
                                 <a className={`nav-link text-capitalize ${activeSection === item ? 'active' : ''}`} href={`#${item}`}>
                                     {item}

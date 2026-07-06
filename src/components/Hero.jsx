@@ -35,7 +35,7 @@ const Hero = () => {
                         </p>
                         <div className="d-flex flex-wrap gap-3 mb-5">
                             <a href="#projects" className="btn btn-primary-custom px-4 py-2 rounded-pill fw-medium">View Projects</a>
-                            <a href="./resume/hari_resume.pdf" className="btn btn-outline-custom px-4 py-2 rounded-pill fw-medium">Download Resume</a>
+                            <a href="/resume/resume_hari-nithin.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline-custom px-4 py-2 rounded-pill fw-medium">View Resume</a>
                         </div>
                         <div className="social-links d-flex gap-3">
                             <a href="https://github.com/Harinithin-ops" className="social-icon" aria-label="GitHub"><i className="fa-brands fa-github"></i></a>

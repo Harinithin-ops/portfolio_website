@@ -1003,3 +1003,164 @@ section {
         border-right: 1px solid rgba(255, 255, 255, 0.1);
     }
 }
+
+/* ==========================================================================
+   EXPERIENCE SECTION
+   ========================================================================== */
+
+/* Internship / experience card */
+.exp-card {
+    position: relative;
+    overflow: hidden;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.exp-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent-primary), var(--accent-secondary));
+    border-radius: 4px 0 0 4px;
+}
+
+.exp-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 60px rgba(16, 185, 129, 0.15);
+}
+
+/* Icon wrapper */
+.exp-icon-wrap {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.15), rgba(52, 211, 153, 0.08));
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 16px rgba(16, 185, 129, 0.2);
+}
+
+/* Badge */
+.exp-badge {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent-primary);
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(16, 185, 129, 0.25);
+    border-radius: 999px;
+    padding: 2px 10px;
+}
+
+/* Meta chips */
+.exp-meta-chip {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--card-border);
+    border-radius: 999px;
+    padding: 4px 14px;
+}
+
+/* Divider */
+.exp-divider {
+    height: 1px;
+    background: linear-gradient(90deg, var(--accent-primary), transparent);
+    opacity: 0.3;
+}
+
+/* Highlight list */
+.exp-highlights li {
+    padding: 6px 0;
+    font-size: 0.9rem;
+    color: var(--text-main);
+    display: flex;
+    align-items: flex-start;
+    gap: 2px;
+    line-height: 1.6;
+}
+
+.exp-highlights li i {
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+/* ── Certificate Preview Card ── */
+.cert-preview-card {
+    position: relative;
+    overflow: hidden;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.cert-preview-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 60px rgba(16, 185, 129, 0.15);
+}
+
+/* Pulsing glow ring around the award icon */
+.cert-glow-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cert-glow-ring {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.15), rgba(52, 211, 153, 0.08));
+    border: 2px solid rgba(16, 185, 129, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 30px rgba(16, 185, 129, 0.25), 0 0 60px rgba(16, 185, 129, 0.1);
+    animation: cert-pulse 3s ease-in-out infinite;
+}
+
+@keyframes cert-pulse {
+    0%, 100% { box-shadow: 0 0 30px rgba(16, 185, 129, 0.25), 0 0 60px rgba(16, 185, 129, 0.1); }
+    50%       { box-shadow: 0 0 45px rgba(16, 185, 129, 0.4),  0 0 80px rgba(16, 185, 129, 0.2); }
+}
+
+/* Decorative horizontal lines */
+.cert-lines {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    width: 100%;
+    max-width: 200px;
+}
+
+.cert-line {
+    height: 2px;
+    width: 100%;
+    background: linear-gradient(90deg, transparent, rgba(16, 185, 129, 0.4), transparent);
+    border-radius: 2px;
+}
+
+.cert-line--short {
+    width: 60%;
+    opacity: 0.5;
+}
+
+/* Cert button hover swap */
+.exp-cert-btn {
+    transition: all var(--transition-fast);
+    min-width: 190px;
+}
+
+.exp-cert-btn:hover {
+    letter-spacing: 0.03em;
+}
+

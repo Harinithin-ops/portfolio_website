@@ -12,6 +12,24 @@ const projects = [
         githubLink: "https://github.com/Harinithin-ops/ai-voice-assistant"
     },
     {
+        title: "QR Based Food Ordering System",
+        description: "A contactless, QR-driven food ordering platform enabling diners to scan, browse, and place orders directly from their table. Built with a real-time Supabase backend for instant kitchen updates, dynamic cart management, and a secure admin panel protected by email OTP verification.",
+        tags: ["React", "Vite", "Supabase", "Bootstrap", "Framer Motion"],
+        image: "/kavitha_hotel_mockup_1778997222119.png",
+        color: "#059669",
+        liveLink: "https://kavithahotel.vercel.app/",
+        githubLink: "https://github.com/Harinithin-ops/qr_order_table"
+    },
+    {
+        title: "Loop",
+        description: "A premium AI-assisted social media platform featuring a sleek dark interface with an infinite-scroll home feed, short-form Reels, real-time messaging, and a smart AI assistant. Built with Next.js and Supabase for seamless social discovery and creator engagement.",
+        tags: ["Next.js", "Supabase", "Tailwind CSS", "Framer Motion"],
+        image: "/loop_social_media_mockup_1783354191148.png",
+        color: "#e2e8f0",
+        liveLink: "https://loop-ochre-gamma.vercel.app/",
+        githubLink: "https://github.com/Harinithin-ops/qr_order_table"
+    },
+    {
         title: "E-Commerce Nexus",
         description: "A premium shopping experience with high-end fashion products, featuring seamless Stripe integration and a custom admin dashboard for inventory management.",
         tags: ["React", "Html", "Css", "Vite"],
