@@ -1164,3 +1164,73 @@ section {
     letter-spacing: 0.03em;
 }
 
+/* ==========================================================================
+   MOBILE OPTIMIZATIONS
+   ========================================================================== */
+@media (max-width: 991.98px) {
+    /* Reduce hero image size on tablets/phones */
+    .hero-image-placeholder {
+        width: 300px;
+        height: 300px;
+        max-width: 100%;
+        margin: 2rem auto 0;
+    }
+
+    /* Reduce giant text sizes */
+    .display-3 {
+        font-size: 2.8rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    /* Reduce section padding for less empty space */
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    /* Center align Hero section text and elements */
+    .hero-content {
+        text-align: center;
+    }
+    
+    .hero .d-flex.flex-wrap.gap-3,
+    .hero .social-links {
+        justify-content: center;
+    }
+    
+    .hero p.lead.pe-lg-5 {
+        padding-right: 0 !important;
+        font-size: 1.05rem;
+    }
+
+    /* Hero Text Adjustments */
+    .display-3 {
+        font-size: 2.3rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    /* Adjust glowing shapes so they don't overflow horizontally */
+    .shape-1, .shape-2 {
+        width: 250px;
+        height: 250px;
+    }
+
+    /* Reduce glass card padding for more usable screen space */
+    .glass-card {
+        padding: 1.5rem !important;
+    }
+    
+    /* Slightly reduce About image size */
+    .about-img {
+        width: 250px;
+        height: 250px;
+    }
+
+    /* Adjust Contact text */
+    .contact-tagline {
+        font-size: 1.25rem;
+    }
+}
